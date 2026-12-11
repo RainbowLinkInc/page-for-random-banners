@@ -11,9 +11,9 @@ Tags: random banners
 
 Requires at least: 4.4.2
 
-Tested up to: 7.1.5
+Tested up to: 7.2
 
-Stable tag: 1.3.8
+Stable tag: 1.3.9
 
 Requires PHP: 8.0
 
@@ -34,7 +34,7 @@ https://youtu.be/rxGcSPCgyfs
 https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15#make_index3
 
 📁 Live Demo:  
-https://www.secure-formmail.net/?rl_pfrb_headerfooter=page-for-random-banners-demo3
+https://www.secure-formmail.net/?p=46
 
 📁 Sample banners are included in:  
 `/wp-content/plugins/page-for-random-banners/example/images`
