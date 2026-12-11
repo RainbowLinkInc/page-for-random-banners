@@ -3,8 +3,8 @@ Contributors: rainbowlinkinc
 Donate link: https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15&link_id=wp
 Tags: random banners
 Requires at least: 4.4.2
-Tested up to: 7.1.4
-Stable tag: 1.3.8
+Tested up to: 7.2
+Stable tag: 1.3.9
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -22,7 +22,7 @@ https://youtu.be/rxGcSPCgyfs
 https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15#make_index3
 
 📁 Live Demo:  
-https://www.secure-formmail.net/?rl_pfrb_headerfooter=page-for-random-banners-demo3
+https://www.secure-formmail.net/?p=46
 
 📁 Sample banners are included in:  
 `/wp-content/plugins/page-for-random-banners/example/images`
@@ -81,6 +81,10 @@ https://youtu.be/rxGcSPCgyfs
 https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15#faq
 
 == Changelog ==
+
+= 1.3.9 =
+Dec 11, 2026: Added a new template, `single-pfrb_OnePage.php`, to the `templates` folder. It works like the existing `single-pfrb_HeaderFooter.php` template and includes built-in styles that display banners side by side. Simply copy the template into your theme folder to start using it. (translated by ChatGPT-6.2 Sol)
+
 = 1.3.8 =
 Jan 2, 2026: Renewed the HowTo-Video and assets. Incorporated the parts had published as components on Github into the templates.
 - New Plugin-Logo Created by ChatGPT-5.2 

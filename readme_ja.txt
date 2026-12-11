@@ -3,8 +3,8 @@ Contributors: rainbowlinkinc
 Donate link: https://jp.Rainbow-Link.com/catalogue.htm?&item_no=RLF15ja&link_id=wp
 Tags: banners, links, page, random banners, links page, ads page, pages
 Requires at least: 4.4.2
-Tested up to: 7.1.4
-Stable tag: 1.3.8
+Tested up to: 7.2
+Stable tag: 1.3.9
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -16,7 +16,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 このプラグインは、ランダムな順番でバナーを表示するカスタムページを作成する機能を提供します。ページを開くたびに、表示される画像バナーの並び順がランダムに入れ替わります。
 
 ▼実物デモ  
-https://www.secure-formmail.net/?rl_pfrb_headerfooter=page-for-random-banners-demo3
+https://www.secure-formmail.net/?p=84
 
 📺 動画:使用方法   
 https://youtu.be/rxGcSPCgyfs
@@ -81,6 +81,12 @@ https://jp.Rainbow-link.com/catalogue.htm?&item_no=RLF15ja#make_index2
 https://jp.Rainbow-Link.com/catalogue.htm?&item_no=RLF15ja#faq
 
 == 更新履歴 ==
+
+
+= 1.3.9 =
+Dec 11, 2026: 「templates」フォルダに、「single-pfrb_OnePage.php」という新しいテンプレートを追加しました。既存のテンプレート「single-pfrb_HeaderFooter.php」と同じ内容ですが、バナーを横並びにするためのスタイルを直接書き込んだので、テーマ内にコピーするだけで、すくにお使いいただけます。
+
+
 = 1.3.8 =
 Jan 2, 2026: ハウツー動画とassetsを更新しました。Githubに部品として公開していたパーツをtemplatesに組み入れました。
 - 本プラグインの新規ロゴは、 ChatGPT-5.2 に作成していただきました！

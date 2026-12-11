@@ -17,6 +17,7 @@ Copyright RainbowLink Inc. (email : info@Rainbow-Link.com)
     along with this program; if not, write to the Free Software
     Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 */
+if(!defined('ABSPATH')){ die('Invalid request.'); }
 if ( ! defined( 'rl_pfrb_dir_path' ) ) exit; 
 ?>
 <?php get_header(); ?>

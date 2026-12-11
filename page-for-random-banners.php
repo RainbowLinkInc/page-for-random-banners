@@ -3,8 +3,8 @@
 Plugin Name: Page for Random Banners
 Plugin URI: http://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15&link_id=wp
 Description: This plugin allows you to create a custom page where banner images are displayed in a different random order every time the page is loaded.
-Version: 1.3.8
-Stable tag: 1.3.8
+Version: 1.3.9
+Stable tag: 1.3.9
 Requires at least: 4.4.2
 Requires PHP: 8.0
 Author: RainbowLink Inc.
