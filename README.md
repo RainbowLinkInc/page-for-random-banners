@@ -67,9 +67,9 @@ https://www.Rainbow-Link.com/catalogue.htm?&item_no=RLF15#inquiry
 
 
 【Latest Update】
-= 1.3.9 =
+1.3.9
 Dec 11, 2026: Added a new template, `single-pfrb_OnePage.php`, to the `templates` folder. It works like the existing `single-pfrb_HeaderFooter.php` template and includes built-in styles that display banners side by side. Simply copy the template into your theme folder to start using it. (translated by ChatGPT-6.2 Sol)
 
-= 1.3.8 =
+1.3.8
 Jan 2, 2026: Renewed the HowTo-Video and assets. Incorporated the parts had published as components on Github into the templates.
 - New Plugin-Logo Created by ChatGPT-5.2 
